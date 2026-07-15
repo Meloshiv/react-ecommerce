@@ -1,0 +1,173 @@
+.container-16 {
+  margin: 30px;
+  color: white;
+  font-family: mahesh;
+  background-color: #16161c;
+  padding: 10px;
+}
+.Info-section .field {
+  border: solid 1px green;
+}
+.Info-section .field1 {
+  font-size: 17px;
+  padding: 4px;
+}
+.container-16-1 {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+  position: relative;
+  padding: 10px;
+  flex-direction: column;
+}
+.container-16-1 input[type="file"]{
+  width: 10vw;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 50px 10px;
+  background-color: rgb(44, 42, 42);
+  border-radius: 50%;
+}
+.container-16-1 img {
+  width: 10vw;
+  height: 150px;
+background-color: #000000ad;
+ 
+  border-radius: 50%;
+}
+.container-16-1 input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+.toggle-class {
+  border-bottom: solid green 1px !important;
+  padding: 5px 0px;
+  margin-right: 10px;
+}
+.container-16-1 div {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.container-16-1 .edit {
+  position: absolute;
+  right: 10px;
+  top: -25px;
+  color: blue;
+  font-weight: 600;
+  font-family: mahesh;
+  cursor: pointer;
+}
+.container-16-1 .submit {
+  position: absolute;
+  right: -70px;
+  background-color: green;
+  padding: 5px 10px;
+  font-weight: 600;
+  color: #000;
+  font-size: 15px;
+  font-family: mahesh;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.container-16-2 {
+  display: flex;
+  justify-content: center;
+gap: 30px;
+  margin: 20px 0px;
+}
+.container-16-2 .tab {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.container-16-2 .tab a {
+  margin: 0px 20px;
+  font-size: 17px;
+  padding: 10px 0px;
+  border-bottom: solid rgba(255, 255, 255, 0.356) 1px;
+}
+.container-16-2 div span:nth-child(3) {
+  background-color: rgba(0, 0, 255, 0.516);
+  padding: 5px 30px;
+  color: #000;
+  font-weight: 600;
+  width: 15vw;
+  margin: 10px 20px;
+  text-align: center;
+  border-radius: 2px;
+}
+.container-16-2 div button {
+  background-color: rgb(53, 52, 52);
+  width: 15vw;
+  padding: 5px 30px;
+  margin: 10px 20px;
+ 
+  height: 40px;
+  color:red;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 17px;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+
+  text-align: center;
+}
+@media (max-width: 728px) {
+ 
+    .Info-section .field1 {
+border-radius: 0px;
+       width: 100%;
+       border-bottom: solid rgba(255, 255, 255, 0.356) 1px;
+      }
+    .container-16-1 .edit {
+       
+        right: 20px;
+        top: -20px;
+      
+      }
+      .container-16-1 .submit {
+
+        right: 100px;
+      bottom: -40px;
+        padding: 5px 10px;
+     
+      }
+    .container-16-1 img {
+        width: 35vw;
+        height: 130px;
+   
+      }
+
+  .container-16 {
+    margin: 0px 5px;
+ 
+  }
+  .container-16-2 {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .container-16-2 .tab {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .container-16-2 .tab a {
+    margin: 10px 0px;
+    font-size: 14px;
+  }
+
+  .container-16-2 div span:nth-child(3),
+  .container-16-2 div span:nth-child(4) {
+    width: 40vw;
+    margin: 10px 0px;
+  }
+}
